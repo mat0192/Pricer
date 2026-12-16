@@ -1,9 +1,10 @@
 #Marché
-Sp=100 
-r=2.5
-vol=10
+s0=100 
+r=0.025
+sigma=0.10 
 #Produit 
 T=3
-Bc=80
-Ba=100
-Bp=50
+Barriere_coupon=80
+Barriere_autocall=100
+Barriere_protection=50
+q=0

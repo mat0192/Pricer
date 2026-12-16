@@ -1,1 +1,9 @@
-
+#Marché
+Sp=100 
+r=2.5
+vol=10
+#Produit 
+T=3
+Bc=80
+Ba=100
+Bp=50

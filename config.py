@@ -11,3 +11,4 @@ q=0
 n_simus = 10000
 n_obs_par_an = 4
 coupon = 0.02
+capital_investi=1000

@@ -1,3 +1,7 @@
+import config
 import numpy as np 
-def prixer_autocall(): 
-  np.array(f,g)/100 #moyene ? et f et g font ref aux auytres trucs d avant 
+def calcul_coupon(prix):
+  if prix>= config.Barriere_coupon:
+    return(capital_investi*config.coupon)
+else 
+  return(capital_investi)
